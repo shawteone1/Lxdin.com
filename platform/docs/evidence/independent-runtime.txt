@@ -1,0 +1,5 @@
+PASS: npm ci --ignore-scripts
+PASS: node scripts/manage.mjs migrate
+PASS: node scripts/manage.mjs seed
+PASS: node scripts/manage.mjs audit
+PASS: application copied outside repository starts and serves its own UI/health with isolated SQLite store; no commercial-source dependency.

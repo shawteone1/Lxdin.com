@@ -1,0 +1,38 @@
+
+> lxdin-enterprise-test-platform@1.0.0 test
+> node --test test/*.test.mjs
+
+✔ complete persistent authorized workflow releases only parent-selected claims and records access/history/audit (411.468288ms)
+✔ both organization and assigned-parent boundaries apply to lists, detail, consent and provider events (404.520918ms)
+✔ parents cannot read another assigned parent even in the same organization (280.653123ms)
+✔ rejection prevents submission; consent cannot be rewritten or scopes escalated (267.555615ms)
+✔ revocation clears stored outcomes and prevents replay/retry resurrection (274.24424ms)
+✔ expiration applies before consent and to previously released results, including restart (267.016474ms)
+✔ deterministic adapter and HTTP workflows cover all six scenarios without vendor calls (291.051003ms)
+✔ unavailable failures persist, respect backoff and stop at three attempts (271.392144ms)
+✔ committed queued jobs resume after application restart and worker tick (1411.438954ms)
+✔ provider event replay is idempotent and conflicting contents are rejected atomically (266.180327ms)
+✔ unrequested/malformed provider claims and unauthenticated status mutations are blocked (280.325228ms)
+✔ sessions rotate, persist, enforce HttpOnly/SameSite and invalidate on logout (298.50271ms)
+✔ server enforces both idle and absolute session expiration (267.574192ms)
+✔ HTTPS configuration emits Secure host cookie and refuses insecure origins (263.584052ms)
+✔ exact Origin, content type, CSRF, Unicode tokens and unknown fields fail safely (231.200775ms)
+✔ persistent login throttling does not leak passwords through operational logs (431.287248ms)
+✔ audit and status/provider ledgers reject mutation; wrong audit key fails startup (281.322511ms)
+✔ audit failures roll back workflow writes; damaged audit content fails integrity verification (227.398658ms)
+✔ migrations are idempotent/checksummed and seed never silently replaces existing credentials (164.891183ms)
+✔ database foreign keys prevent cross-tenant association even outside the service layer (222.039654ms)
+✔ static application is isolated, CSP-hardened and preserves exact approved logo bytes (188.69688ms)
+✔ concurrent decisions create one consent/job; pending revocation cancels work before dispatch (280.613151ms)
+✔ versioned provider interface handles thrown/malformed adapter responses without releasing claims (280.981145ms)
+✔ unknown methods, credential fields and SQL-shaped identities do not bypass API contracts (245.037584ms)
+✔ versioned API documentation covers executable routes and request response shape (199.835995ms)
+✔ unknown URL paths and query contents are not copied into operational logs (206.003286ms)
+ℹ tests 26
+ℹ suites 0
+ℹ pass 26
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 8416.345486

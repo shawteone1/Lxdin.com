@@ -1,0 +1,7 @@
+var/
+.env
+.env.*
+!.env.example
+node_modules/
+__pycache__/
+artifacts/

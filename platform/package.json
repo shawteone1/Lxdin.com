@@ -1,0 +1,17 @@
+{
+  "name": "lxdin-enterprise-test-platform",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "start": "node src/server.mjs",
+    "migrate": "node scripts/manage.mjs migrate",
+    "seed": "node scripts/manage.mjs seed",
+    "audit:verify": "node scripts/manage.mjs audit",
+    "test": "node --test test/*.test.mjs",
+    "test:browser": "python3 test/browser.py"
+  }
+}

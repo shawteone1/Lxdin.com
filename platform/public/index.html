@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#071522" />
+    <title>LXDiN | Enterprise Test Platform</title>
+    <link rel="icon" href="/assets/icon.png" type="image/png" />
+    <link rel="stylesheet" href="/app.css" />
+    <script src="/app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to workspace</a>
+    <header>
+      <a href="/" aria-label="LXDiN test platform home"
+        ><img
+          src="/assets/logo.webp"
+          width="144"
+          height="93"
+          alt="LXDiN — IDENTITY. CONSENT. CONTROL."
+      /></a>
+      <div>
+        <strong>Enterprise test platform</strong
+        ><span>Independent operational workspace</span>
+      </div>
+      <button id="logout" hidden>Sign out</button>
+    </header>
+    <div class="notice">
+      <strong>SYNTHETIC DATA ONLY</strong> · NSID simulator v1 · No live
+      provider, real identity documents or production accounts.
+    </div>
+    <main id="main">
+      <div id="feedback" role="status" aria-live="polite"></div>
+      <section id="login-panel" class="panel narrow">
+        <p class="eyebrow">SECURE TEST WORKSPACE</p>
+        <h1>Clear permission.<br />Controlled handoffs.</h1>
+        <p>
+          Sign in with an explicitly seeded test account. Records persist in
+          this application's isolated database.
+        </p>
+        <form id="login-form">
+          <label
+            >Synthetic account<select id="email" name="email" required>
+              <option value="club.north@synthetic.test">
+                North · Club workspace
+              </option>
+              <option value="parent.north@synthetic.test">
+                North · Parent workspace
+              </option>
+              <option value="club.south@synthetic.test">
+                South · Club workspace
+              </option>
+              <option value="parent.south@synthetic.test">
+                South · Parent workspace
+              </option>
+            </select></label
+          ><label
+            >Test account password<input
+              id="password"
+              name="password"
+              type="password"
+              autocomplete="current-password"
+              minlength="16"
+              maxlength="128"
+              required /></label
+          ><button class="primary" type="submit">Sign in</button>
+        </form>
+        <p class="small">
+          The operator supplies the password when seeding. No automatic sign-in
+          or public default password. Use fictional records only.
+        </p>
+      </section>
+      <section id="workspace" hidden>
+        <div class="workspace-heading">
+          <div>
+            <p class="eyebrow" id="identity"></p>
+            <h1 id="workspace-title"></h1>
+            <p id="tenant"></p>
+          </div>
+          <div class="toolbar">
+            <button id="refresh">Refresh workspace</button
+            ><button id="show-audit">Review audit events</button>
+          </div>
+        </div>
+        <div class="columns">
+          <section id="club-panel" class="panel" hidden>
+            <h2>Define a verification requirement</h2>
+            <p>
+              Set a purpose and request only the outcomes needed. Submission
+              cannot start until the parent authorizes.
+            </p>
+            <form id="request-form">
+              <label
+                >Assigned fictional parent<select
+                  id="parent"
+                  required
+                ></select></label
+              ><label
+                >Purpose<select id="purpose">
+                  <option value="club_registration">Club registration</option>
+                  <option value="age_band_check">Age-band check</option>
+                  <option value="participation_eligibility">
+                    Participation eligibility
+                  </option>
+                </select></label
+              >
+              <fieldset>
+                <legend>Requested outcomes</legend>
+                <label class="check"
+                  ><input
+                    type="checkbox"
+                    value="verification_status"
+                    checked
+                    disabled
+                  />Status (required)</label
+                ><label class="check"
+                  ><input
+                    type="checkbox"
+                    id="scope-age"
+                    value="age_band"
+                  />Synthetic age band</label
+                ><label class="check"
+                  ><input
+                    type="checkbox"
+                    id="scope-eligibility"
+                    value="eligibility"
+                  />Eligibility outcome</label
+                >
+              </fieldset>
+              <label
+                >Deterministic provider scenario<select id="scenario">
+                  <option>verified</option>
+                  <option>pending</option>
+                  <option>rejected</option>
+                  <option>expired</option>
+                  <option>revoked</option>
+                  <option>unavailable</option>
+                </select></label
+              ><label
+                >Request expires in minutes<input
+                  id="expiry"
+                  type="number"
+                  min="1"
+                  max="4320"
+                  value="60"
+                  required /></label
+              ><button class="primary" type="submit">
+                Create verification request
+              </button>
+            </form>
+          </section>
+          <section class="panel requests">
+            <div class="section-heading">
+              <h2>Your requests</h2>
+              <span id="request-count"></span>
+            </div>
+            <p>
+              Choose a request to inspect its purpose, consent, permitted
+              outcomes and persistent status history.
+            </p>
+            <div id="requests"></div>
+          </section>
+          <section
+            class="panel detail"
+            id="detail"
+            hidden
+            aria-label="Request details"
+          ></section>
+        </div>
+        <section id="audit-panel" class="panel" hidden>
+          <h2>Organization-scoped audit events</h2>
+          <p>
+            Append-only events are HMAC-linked and verified on application
+            startup. A separate audit command checks the complete chain.
+          </p>
+          <ol id="audit-events"></ol>
+        </section>
+      </section>
+    </main>
+    <footer>
+      LXDiN — A technology venture from LA02UK.<span
+        >Standalone synthetic test environment · No live NSID connection.</span
+      >
+    </footer>
+  </body>
+</html>
