@@ -1,0 +1,14 @@
+{
+  "name": "LXDiN private synthetic review",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:24-bookworm",
+  "features": { "ghcr.io/devcontainers/features/github-cli:1": {} },
+  "remoteUser": "node",
+  "forwardPorts": [4700],
+  "portsAttributes": {
+    "4700": { "label": "LXDiN — private synthetic application", "protocol": "http", "onAutoForward": "notify" }
+  },
+  "postCreateCommand": "npm --prefix platform ci --ignore-scripts",
+  "postStartCommand": "node platform/scripts/codespaces.mjs start",
+  "postAttachCommand": "node platform/scripts/codespaces.mjs review",
+  "customizations": { "vscode": { "settings": { "terminal.integrated.defaultProfile.linux": "bash" } } }
+}

@@ -12,6 +12,8 @@
     "seed": "node scripts/manage.mjs seed",
     "audit:verify": "node scripts/manage.mjs audit",
     "test": "node --test test/*.test.mjs",
-    "test:browser": "python3 test/browser.py"
+    "test:browser": "python3 test/browser.py",
+    "review": "node scripts/codespaces.mjs review",
+    "review:verify": "node scripts/codespaces.mjs verify"
   }
 }

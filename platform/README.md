@@ -2,6 +2,10 @@
 
 Functional, persistent, server-authorized synthetic verification application. This is separately runnable software in `platform/`; it does not import, serve or change the commercial site or its historical demonstration. No live NSID account or API is connected.
 
+## Review privately on iPad with Codespaces
+
+[Open/create the review Codespace](https://codespaces.new/shawteone1/Lxdin.com/tree/codex/lxdin-enterprise-platform-v1). Startup, private port 4700, persistent synthetic state and secure origin/cookies are automatic. Credentials open only in the authenticated editor, never on a public endpoint. See [simple iPad review instructions](docs/CODESPACES.md). The actual application URL is printed only after private HTTPS checks pass.
+
 ## Local startup
 
 Requires Node.js **24 LTS** and npm (tested on 24.22.1; .node-version records it). Runtime uses only Node built-ins, including `node:sqlite`; there are no third-party npm dependencies. SQLite's experimental warning can occur on supported Node versions. From the repository root:

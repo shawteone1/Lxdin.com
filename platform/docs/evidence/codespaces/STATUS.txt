@@ -1,0 +1,18 @@
+Codespaces setup qualification — 2026-11-24
+Application baseline: c39bff4f50bc9456917fb117f493af7bc31ae484
+
+PASS: original application backend/UI/migration and commercial website files unchanged.
+PASS: Node 24 devcontainer image manifest exists (HTTP 200 from Microsoft registry).
+PASS: setup tests enforce private-only port metadata and validated GitHub browse URL.
+PASS: protected external state, unique synthetic credentials, key/hash/session persistence,
+      and fail-closed handling of lost key/database/credential files.
+PASS: authenticated HTTPS-probe logic refuses anonymous application access (local mocks).
+PASS: existing four-viewport browser journeys run locally in sandboxed Chromium.
+
+BLOCKED: this GitHub integration returns 403 Resource not accessible by integration for
+repository Codespaces machine access. No Codespace is visible to this session.
+No actual private Codespaces HTTPS preview URL or owner Safari access is verified yet.
+Node forwarding/owner-gate checks above use local mocks; browser results use local test server.
+The first real Codespace attachment is configured to run the full HTTPS acceptance probe,
+including process restart, and save its result privately. Those future results are not
+reported as already passed. Owner action: create/open a Codespace for this development branch.

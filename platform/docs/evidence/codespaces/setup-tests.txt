@@ -1,0 +1,46 @@
+
+> lxdin-enterprise-test-platform@1.0.0 test
+> node --test test/*.test.mjs
+
+✔ Codespaces context requires actual runtime identity and keeps state outside the checkout (1.931866ms)
+✔ initialization is private and idempotent; accounts, sessions, audit key and database survive repeat startup (454.979334ms)
+✔ lost key or credentials never silently regenerates or resets an existing database (353.561024ms)
+✔ private port enforcement uses the GitHub-returned HTTPS browse URL and rejects public/org/mismatched origins (1.317961ms)
+✔ HTTPS probe authenticates with the forwarding token but refuses anonymous application access (7.780612ms)
+✔ devcontainer selects Node 24, forwards only the review port and does not add public visibility or credential endpoints (1.846856ms)
+✔ a missing database in an initialized review is not silently replaced with an empty store (355.259ms)
+✔ HTTPS verification selects the application cookie rather than a GitHub forwarding cookie (1.959214ms)
+✔ complete persistent authorized workflow releases only parent-selected claims and records access/history/audit (382.274886ms)
+✔ both organization and assigned-parent boundaries apply to lists, detail, consent and provider events (375.391464ms)
+✔ parents cannot read another assigned parent even in the same organization (287.133546ms)
+✔ rejection prevents submission; consent cannot be rewritten or scopes escalated (299.721844ms)
+✔ revocation clears stored outcomes and prevents replay/retry resurrection (281.793467ms)
+✔ expiration applies before consent and to previously released results, including restart (289.940613ms)
+✔ deterministic adapter and HTTP workflows cover all six scenarios without vendor calls (355.386774ms)
+✔ unavailable failures persist, respect backoff and stop at three attempts (284.102642ms)
+✔ committed queued jobs resume after application restart and worker tick (1401.089429ms)
+✔ provider event replay is idempotent and conflicting contents are rejected atomically (258.440127ms)
+✔ unrequested/malformed provider claims and unauthenticated status mutations are blocked (246.015884ms)
+✔ sessions rotate, persist, enforce HttpOnly/SameSite and invalidate on logout (247.163408ms)
+✔ server enforces both idle and absolute session expiration (256.519499ms)
+✔ HTTPS configuration emits Secure host cookie and refuses insecure origins (198.961199ms)
+✔ exact Origin, content type, CSRF, Unicode tokens and unknown fields fail safely (224.046302ms)
+✔ persistent login throttling does not leak passwords through operational logs (423.645035ms)
+✔ audit and status/provider ledgers reject mutation; wrong audit key fails startup (260.130231ms)
+✔ audit failures roll back workflow writes; damaged audit content fails integrity verification (201.044926ms)
+✔ migrations are idempotent/checksummed and seed never silently replaces existing credentials (162.305696ms)
+✔ database foreign keys prevent cross-tenant association even outside the service layer (195.423561ms)
+✔ static application is isolated, CSP-hardened and preserves exact approved logo bytes (207.79261ms)
+✔ concurrent decisions create one consent/job; pending revocation cancels work before dispatch (257.890212ms)
+✔ versioned provider interface handles thrown/malformed adapter responses without releasing claims (249.615715ms)
+✔ unknown methods, credential fields and SQL-shaped identities do not bypass API contracts (240.84551ms)
+✔ versioned API documentation covers executable routes and request response shape (202.723591ms)
+✔ unknown URL paths and query contents are not copied into operational logs (208.798336ms)
+ℹ tests 34
+ℹ suites 0
+ℹ pass 34
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 8242.350835

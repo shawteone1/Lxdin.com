@@ -1,0 +1,5 @@
+PASS browser desktop
+PASS browser ipad-landscape
+PASS browser ipad-portrait
+PASS browser phone
+PASS: four viewport functional browser journeys; artifacts: /workspace/scratch/lxdin-codespaces-browser
