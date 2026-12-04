@@ -68,3 +68,7 @@ Browser runner uses a fresh temporary SQLite database and ephemeral key, normal 
 - [Future isolated deployment and rollback](docs/DEPLOYMENT.md).
 
 This is a synthetic operational test foundation, not a production identity service or security/compliance certification. No real identifiers, document images, health information or payment data should be submitted. No merge, publication, domain/DNS/GoDaddy or real-provider change is included.
+
+## Player wallet and club paperwork
+
+See [the synthetic wallet/paperwork guide](docs/WALLET-PAPERWORK.md) for the new workflow, API supplement, limitations, private Codespaces restart and recovery instructions. [Qualification evidence](docs/evidence/wallet-paperwork/STATUS.md) distinguishes local Chromium tests from private HTTPS and native Safari review.

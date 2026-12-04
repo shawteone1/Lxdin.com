@@ -14,6 +14,7 @@
     "test": "node --test test/*.test.mjs",
     "test:browser": "python3 test/browser.py",
     "review": "node scripts/codespaces.mjs review",
-    "review:verify": "node scripts/codespaces.mjs verify"
+    "review:verify": "node scripts/codespaces.mjs verify",
+    "test:wallet-browser": "python3 test/wallet-browser.py"
   }
 }

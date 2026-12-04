@@ -1,0 +1,114 @@
+[
+  {
+    "viewport": [
+      1440,
+      1000
+    ],
+    "device": "desktop",
+    "passed": true,
+    "nativeSafari": false,
+    "checks": [
+      "UI player creation",
+      "health source save",
+      "fictional payment method",
+      "custom form/upload/retention",
+      "checklist assignment",
+      "selective consent",
+      "NSID simulation",
+      "separate wallet transfer permission",
+      "payment authorization/receipt",
+      "simulated signing/submission",
+      "club health acceptance",
+      "club paperwork approval",
+      "manual handoff/ack",
+      "revocation leaves retained paperwork",
+      "no overflow",
+      "logo loaded",
+      "no browser errors"
+    ]
+  },
+  {
+    "viewport": [
+      1024,
+      768
+    ],
+    "device": "ipad-landscape",
+    "passed": true,
+    "nativeSafari": false,
+    "checks": [
+      "UI player creation",
+      "health source save",
+      "fictional payment method",
+      "custom form/upload/retention",
+      "checklist assignment",
+      "selective consent",
+      "NSID simulation",
+      "separate wallet transfer permission",
+      "payment authorization/receipt",
+      "simulated signing/submission",
+      "club health acceptance",
+      "club paperwork approval",
+      "manual handoff/ack",
+      "revocation leaves retained paperwork",
+      "no overflow",
+      "logo loaded",
+      "no browser errors"
+    ]
+  },
+  {
+    "viewport": [
+      768,
+      1024
+    ],
+    "device": "ipad-portrait",
+    "passed": true,
+    "nativeSafari": false,
+    "checks": [
+      "UI player creation",
+      "health source save",
+      "fictional payment method",
+      "custom form/upload/retention",
+      "checklist assignment",
+      "selective consent",
+      "NSID simulation",
+      "separate wallet transfer permission",
+      "payment authorization/receipt",
+      "simulated signing/submission",
+      "club health acceptance",
+      "club paperwork approval",
+      "manual handoff/ack",
+      "revocation leaves retained paperwork",
+      "no overflow",
+      "logo loaded",
+      "no browser errors"
+    ]
+  },
+  {
+    "viewport": [
+      390,
+      844
+    ],
+    "device": "phone",
+    "passed": true,
+    "nativeSafari": false,
+    "checks": [
+      "UI player creation",
+      "health source save",
+      "fictional payment method",
+      "custom form/upload/retention",
+      "checklist assignment",
+      "selective consent",
+      "NSID simulation",
+      "separate wallet transfer permission",
+      "payment authorization/receipt",
+      "simulated signing/submission",
+      "club health acceptance",
+      "club paperwork approval",
+      "manual handoff/ack",
+      "revocation leaves retained paperwork",
+      "no overflow",
+      "logo loaded",
+      "no browser errors"
+    ]
+  }
+]

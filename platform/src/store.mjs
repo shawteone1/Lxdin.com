@@ -64,26 +64,41 @@ export class Store {
     this.db.exec(
       "CREATE TABLE IF NOT EXISTS schema_migrations(version INTEGER PRIMARY KEY,checksum TEXT NOT NULL,applied_at INTEGER NOT NULL)",
     );
-    const sql = readFileSync(
-        new URL("../migrations/001_initial.sql", import.meta.url),
-        "utf8",
-      ),
-      checksum = hash(sql),
-      existing = this.one("SELECT * FROM schema_migrations WHERE version=1");
-    if (this.one("SELECT version FROM schema_migrations WHERE version<>1"))
+    if (
+      this.one(
+        "SELECT version FROM schema_migrations WHERE version NOT IN (1,2)",
+      )
+    )
       throw Error("Unsupported database migration version.");
-    if (existing && existing.checksum !== checksum)
-      throw Error("Migration checksum mismatch.");
-    if (!existing)
-      this.tx(() => {
-        this.db.exec(sql);
-        this.run(
-          "INSERT INTO schema_migrations VALUES(1,?,?)",
-          checksum,
-          this.clock(),
-        );
-      });
+    for (const [version, file] of [
+      [1, "001_initial.sql"],
+      [2, "002_wallet.sql"],
+    ]) {
+      const sql = readFileSync(
+        new URL("../migrations/" + file, import.meta.url),
+        "utf8",
+      );
+      const checksum = hash(sql);
+      const existing = this.one(
+        "SELECT * FROM schema_migrations WHERE version=?",
+        version,
+      );
+      if (existing && existing.checksum !== checksum)
+        throw Error("Migration checksum mismatch.");
+      if (!existing)
+        this.tx(() => {
+          this.db.exec(sql);
+          this.run(
+            "INSERT INTO schema_migrations VALUES(?,?,?)",
+            version,
+            checksum,
+            this.clock(),
+          );
+        });
+    }
     for (const name of [
+      "portfolio_no_update",
+      "portfolio_no_delete",
       "audit_no_update",
       "audit_no_delete",
       "history_no_update",

@@ -1,4 +1,5 @@
 import http from "node:http";
+import { Portfolio } from "./portfolio.mjs";
 import { randomUUID, timingSafeEqual } from "node:crypto";
 import { readFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
@@ -42,6 +43,7 @@ export function createApplication(options = {}) {
     idleMs: options.idleMs,
     provider: options.provider,
   });
+  const portfolio = new Portfolio(store);
   const cookieName = secure ? "__Host-lxdin_session" : "lxdin_session",
     log = options.log || ((row) => console.log(JSON.stringify(row)));
   const cookie = (token, maxAge) =>
@@ -56,13 +58,15 @@ export function createApplication(options = {}) {
   const readBody = async (req) => {
     if (req.headers["content-type"]?.split(";")[0] !== "application/json")
       fail(415, "json_required", "Use application/json.");
+    const limit = req.url === "/api/v1/portfolio" ? 32768 : 8192;
     let size = 0,
       chunks = [];
     for await (const c of req) {
       size += c.length;
-      if (size <= 8192) chunks.push(c);
+      if (size <= limit) chunks.push(c);
     }
-    if (size > 8192) fail(413, "body_too_large", "Request body exceeds 8 KB.");
+    if (size > limit)
+      fail(413, "body_too_large", "Request body exceeds 32 KB.");
     let value;
     try {
       value = JSON.parse(Buffer.concat(chunks).toString());
@@ -203,6 +207,25 @@ export function createApplication(options = {}) {
           "Set-Cookie": cookie("", 0),
         });
       }
+      if (path === "/api/v1/portfolio" && req.method === "GET")
+        return send(200, portfolio.snapshot(user));
+      if (path === "/api/v1/portfolio" && req.method === "POST")
+        return send(200, {
+          record: portfolio.command(user, await readBody(req)),
+        });
+      const doc = path.match(
+        /^\/api\/v1\/documents\/([a-f0-9-]{36})\/([1-9][0-9]{0,5})(?:\/(clearanceDocument|physicalDocument))?$/,
+      );
+      if (doc && req.method === "GET")
+        return send(
+          200,
+          portfolio.document(user, doc[1], Number(doc[2]), doc[3]),
+          "text/plain; charset=utf-8",
+          {
+            "Content-Disposition":
+              "attachment; filename=fictional-document.txt",
+          },
+        );
       if (path === "/api/v1/parents" && req.method === "GET")
         return send(200, { parents: store.parents(user) });
       if (path === "/api/v1/audit" && req.method === "GET")
@@ -261,6 +284,7 @@ export function createApplication(options = {}) {
     timer = setInterval(() => {
       try {
         store.processJobs();
+        portfolio.work();
       } catch {
         log({ level: "error", event: "worker_failed" });
       }
@@ -270,6 +294,7 @@ export function createApplication(options = {}) {
   return {
     server,
     store,
+    portfolio,
     close: async () => {
       if (timer) clearInterval(timer);
       await new Promise((r, j) => server.close((e) => (e ? j(e) : r())));

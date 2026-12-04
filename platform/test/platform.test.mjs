@@ -770,7 +770,7 @@ test("migrations are idempotent/checksummed and seed never silently replaces exi
   await f.restart();
   assert.equal(
     f.app.store.one("SELECT COUNT(*) n FROM schema_migrations").n,
-    1,
+    2,
   );
   f.app.store.run("UPDATE schema_migrations SET checksum='damaged'");
   assert.throws(() => new Store({ path: f.path, key: KEY }), /checksum/);

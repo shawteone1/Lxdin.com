@@ -339,3 +339,53 @@ footer {
     padding: 20px 18px;
   }
 }
+/* Additive workspace controls; commercial website is untouched. */
+.portfolio-section {
+  border-top: 1px solid #274255;
+  margin-top: 1.5rem;
+  padding-top: 1rem;
+  min-width: 0;
+}
+.portfolio-section form {
+  display: grid;
+  gap: 0.7rem;
+  margin: 1rem 0;
+  max-width: 48rem;
+}
+.portfolio-section article {
+  margin: 1rem 0;
+  min-width: 0;
+}
+textarea {
+  width: 100%;
+  min-height: 6rem;
+  background: #071522;
+  color: #eaf3fa;
+  border: 1px solid #526575;
+  border-radius: 6px;
+  padding: 0.7rem;
+  font: inherit;
+}
+.portfolio-section pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.portfolio-section input[type="checkbox"] {
+  width: 1.2rem;
+  min-height: 1.2rem;
+}
+.portfolio-section fieldset label {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+}
+.portfolio-section details {
+  padding: 0.7rem;
+  border: 1px solid #526575;
+  margin: 0.5rem 0;
+}
+.portfolio-section input,
+.portfolio-section select {
+  max-width: 100%;
+  min-width: 0;
+}
