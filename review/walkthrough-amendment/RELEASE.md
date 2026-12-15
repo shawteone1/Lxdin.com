@@ -32,6 +32,9 @@ The operational test workspace and other products remain untouched.
 ## Verification
 
 - Explicit ZIP create_system=Unix, file type and 0644/0755 external attributes.
+- Native unzip test verified 0644 replacement files; existing folders retain
+  their modes until the required explicit five-folder 0755 step. That step was
+  exercised and all resulting bytes/modes verified.
 - Applied the actual ZIP over the prior release in a clean local staging tree,
   restoring stored Unix modes, then verified every payload byte and mode.
 - Restored demo matches both approved Git object and prior live-backup ZIP.
@@ -52,8 +55,11 @@ The operational test workspace and other products remain untouched.
 2. Upload LXDiN-Production-Walkthrough-Amendment.zip into that document root and
    Extract there, allowing replacement of matching files. No enclosing public/
    folder should be introduced. No script, server restart or DNS change is needed.
-3. Check public static files are 0644 and affected directories are 0755 in File
-   Manager. Never use 0777/0666. Do not recursively chmod the whole hosting account.
+3. REQUIRED: In File Manager set these directories to 0755: demo, northstar-demo,
+   fonts, brand, and brand/lxdin. Native unzip testing confirmed that extraction
+   preserves an existing 0700 directory even when the ZIP specifies 0755. It does
+   correctly replace files as 0644. Check index.html, demo/index.html and one brand
+   asset are 0644. Never use 0777/0666 or recursively chmod the hosting account.
 4. Test apex and www: root links, /demo/, /northstar-demo/, /overview/#video,
    original player card, identity result, club handoff and both reset controls.
    Verify fonts/logos now return 200. Ask for independent live verification.
