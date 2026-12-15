@@ -9,8 +9,10 @@ for name,expected in source['sha256'].items():
  assert hashlib.sha256((public/name).read_bytes()).hexdigest()==expected,name+' differs from approved source'
 assert source['northstar_demo']['previous_demo_sha256']==source['baseline_sha256']['demo/index.html']
 assert source['northstar_demo']['review_commit']=='5dd11d87998f1eb902d1d71f7ffc49934864bc23'
-assert not re.search('storm', (public/'demo/index.html').read_text(), re.I)
-assert 'NORTHSTAR-DEMO-001' in (public/'demo/index.html').read_text()
+assert hashlib.sha256((public/'demo/index.html').read_bytes()).hexdigest()==source['walkthrough_amendment']['original_sha256']
+assert not re.search('storm', (public/'northstar-demo/index.html').read_text(), re.I)
+assert 'NORTHSTAR-DEMO-001' in (public/'northstar-demo/index.html').read_text()
+assert 'href="northstar-demo/"' in (public/'index.html').read_text()
 landing=(public/'index.html').read_text(); demo=(public/'demo/index.html').read_text()
 assert landing.count('Explore Interactive Demo')==1
 assert 'href="demo/"' in landing and 'href="../"' in demo
@@ -26,7 +28,7 @@ class Links(HTMLParser):
     if value.startswith('data:'):
      if ';base64,' in value:base64.b64decode(value.split(',',1)[1],validate=True)
     elif not value.startswith(('http:','https:','#')):assert (self.base/urlsplit(value).path).exists(),value
-for name in ['index.html','demo/index.html']:Links((public/name).parent).feed((public/name).read_text())
+for name in ['index.html','demo/index.html','northstar-demo/index.html']:Links((public/name).parent).feed((public/name).read_text())
 scripts=re.findall(r'<script\b[^>]*>(.*?)</script>',demo+landing,re.S)
 assert not re.search(r'\b(fetch\s*\(|XMLHttpRequest|WebSocket|localStorage|sessionStorage)\b',''.join(scripts))
 for p in public.rglob('*'):

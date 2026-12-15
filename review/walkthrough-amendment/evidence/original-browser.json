@@ -1,0 +1,90 @@
+[
+  {
+    "device": "desktop",
+    "viewport": [
+      1440,
+      1000
+    ],
+    "passed": true,
+    "nativeSafari": false,
+    "checks": [
+      "club mark loads",
+      "no Storm text",
+      "identity card",
+      "health and payment",
+      "paperwork signing simulation",
+      "selective authorization",
+      "club review",
+      "simulated receipt",
+      "revocation",
+      "reset",
+      "no writes/CSP violations/overflow"
+    ]
+  },
+  {
+    "device": "ipad-landscape",
+    "viewport": [
+      1024,
+      768
+    ],
+    "passed": true,
+    "nativeSafari": false,
+    "checks": [
+      "club mark loads",
+      "no Storm text",
+      "identity card",
+      "health and payment",
+      "paperwork signing simulation",
+      "selective authorization",
+      "club review",
+      "simulated receipt",
+      "revocation",
+      "reset",
+      "no writes/CSP violations/overflow"
+    ]
+  },
+  {
+    "device": "ipad-portrait",
+    "viewport": [
+      768,
+      1024
+    ],
+    "passed": true,
+    "nativeSafari": false,
+    "checks": [
+      "club mark loads",
+      "no Storm text",
+      "identity card",
+      "health and payment",
+      "paperwork signing simulation",
+      "selective authorization",
+      "club review",
+      "simulated receipt",
+      "revocation",
+      "reset",
+      "no writes/CSP violations/overflow"
+    ]
+  },
+  {
+    "device": "phone",
+    "viewport": [
+      390,
+      844
+    ],
+    "passed": true,
+    "nativeSafari": false,
+    "checks": [
+      "club mark loads",
+      "no Storm text",
+      "identity card",
+      "health and payment",
+      "paperwork signing simulation",
+      "selective authorization",
+      "club review",
+      "simulated receipt",
+      "revocation",
+      "reset",
+      "no writes/CSP violations/overflow"
+    ]
+  }
+]

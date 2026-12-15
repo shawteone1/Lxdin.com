@@ -5,7 +5,7 @@
   "rollback_commit": "e669d849963b333c91128a04df1aa6461d39ac1e",
   "rollback_tag_in_source": "rollback/lockedin-published-v1",
   "sha256": {
-    "index.html": "468c1c50025561abf63aea1e975fc49fb80e0bd63483c84c7a2a6582604aaf61",
+    "index.html": "585b534e9ecd3360773440a6a8efd9f1099294deac5fde3c6a0b4b0b5b39b32c",
     "styles.css": "eb2804c2d6a3182652d2ddf52e4ed155e3849721bef524cd828820b0117a5adb",
     "overview/presentation.js": "e47f49a17d29474d99098c6d32d43536c497e0f5a173793000c053695d0eccb3",
     "overview/index.html": "66553e30f82f9b3907f0aad21d2683a34671dc1fc1b98bea24e80ed63dbbe119",
@@ -15,7 +15,8 @@
     "fonts/manrope-OFL.txt": "58172e0c0fac2cda8a37b348164bb55e44b0e69051e557e92b1d3f6910141f7b",
     "fonts/dm-sans-bold.ttf": "2a8e7f713ee79fbccdef3cef5c787aff47580299f7da60144961e7db2ec08211",
     "fonts/dm-sans-regular.ttf": "b0ae3e89a7d3ef2b1838bb4b1ceb0b17cc3435af061eee809d76aa623ff116e9",
-    "demo/index.html": "e2ad9b1045322625567073c4da6329083f6ae78fe8e02a49376150e8fec2e01d",
+    "demo/index.html": "3944142fe75379a8005f1bb9243dfb48c0ad0749cf0263dc4376b2755b82d3b7",
+    "northstar-demo/index.html": "e2ad9b1045322625567073c4da6329083f6ae78fe8e02a49376150e8fec2e01d",
     "overview/assets/logo.webp": "b6692a93fcb291ca102e3e143721ce6a8920c0e32d98d6aa81c212b9d1e49c41",
     "overview/assets/icon.png": "e5bf073e84c4553e8c210bb53d1cd51766a49e03c35b06eb48fe890fae77339a",
     "overview/assets/dm-sans.ttf": "b0ae3e89a7d3ef2b1838bb4b1ceb0b17cc3435af061eee809d76aa623ff116e9",
@@ -58,5 +59,14 @@
     "presentation_source": "7ae2537e34f15f43d9d358ef452672797b7649c4",
     "scope": "Static presentation and video; no operational backend, login, credentials or database",
     "homepage_change": "Watch the product overview secondary action replaces See the approach"
+  },
+  "walkthrough_amendment": {
+    "original_route": "/demo/",
+    "original_source": "338ba887badfc09be6280cd6fe155eb407934266",
+    "original_sha256": "3944142fe75379a8005f1bb9243dfb48c0ad0749cf0263dc4376b2755b82d3b7",
+    "northstar_route": "/northstar-demo/",
+    "retained_overview": "/overview/",
+    "permissions": "files 0644; directories 0755",
+    "note": "Historical original club branding intentionally preserved in exact recovered original; separate Northstar copy retained."
   }
 }

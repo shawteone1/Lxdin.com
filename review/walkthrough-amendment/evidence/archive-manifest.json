@@ -1,0 +1,102 @@
+{
+  "brand/": {
+    "mode": "0o755",
+    "sha256": null
+  },
+  "brand/lxdin/": {
+    "mode": "0o755",
+    "sha256": null
+  },
+  "demo/": {
+    "mode": "0o755",
+    "sha256": null
+  },
+  "fonts/": {
+    "mode": "0o755",
+    "sha256": null
+  },
+  "northstar-demo/": {
+    "mode": "0o755",
+    "sha256": null
+  },
+  "brand/lxdin/favicon.ico": {
+    "mode": "0o644",
+    "sha256": "879e698361b90e7e2a53c4e2685ec531e2d42acaaa8a9f220f25672386a0355d"
+  },
+  "brand/lxdin/header-432.webp": {
+    "mode": "0o644",
+    "sha256": "b6692a93fcb291ca102e3e143721ce6a8920c0e32d98d6aa81c212b9d1e49c41"
+  },
+  "brand/lxdin/header-864.webp": {
+    "mode": "0o644",
+    "sha256": "9ea66a650de00c888601dab6b48d190c0e8f453d13e8b3b3d6538123f3acee50"
+  },
+  "brand/lxdin/header-original-crop.png": {
+    "mode": "0o644",
+    "sha256": "3d80fb855fb055e8dba80b2f32bbda781d74653f4595118018cdd4fc9db37af8"
+  },
+  "brand/lxdin/icon-16.png": {
+    "mode": "0o644",
+    "sha256": "6d4bc89715be8122175994f2bbe495d264f7d811069931fc4b140d04fcfd0f57"
+  },
+  "brand/lxdin/icon-180.png": {
+    "mode": "0o644",
+    "sha256": "8994dc9137e866539186fac5daf7a732c52c362a80215db25e44b84d246344cd"
+  },
+  "brand/lxdin/icon-192.png": {
+    "mode": "0o644",
+    "sha256": "f19d57a122cd8f8c2e2c592e651ed9c0e802660bdb58a441b046848b657911dd"
+  },
+  "brand/lxdin/icon-32.png": {
+    "mode": "0o644",
+    "sha256": "e5bf073e84c4553e8c210bb53d1cd51766a49e03c35b06eb48fe890fae77339a"
+  },
+  "brand/lxdin/icon-48.png": {
+    "mode": "0o644",
+    "sha256": "ed0925110b4f475d4fe69bf1f094456330294434ce96cd558340c0c1b9bec9fa"
+  },
+  "brand/lxdin/icon-512.png": {
+    "mode": "0o644",
+    "sha256": "f514d4676b999855ac58793bc27628a14570f9bf6bdcd64390e278e04ad509b6"
+  },
+  "brand/lxdin/icon-64.png": {
+    "mode": "0o644",
+    "sha256": "1c7c57ff2ceff7dd4325261320c67adf2a6e0a08368b09cd50d36b1e4a93dc30"
+  },
+  "demo/index.html": {
+    "mode": "0o644",
+    "sha256": "3944142fe75379a8005f1bb9243dfb48c0ad0749cf0263dc4376b2755b82d3b7"
+  },
+  "fonts/dm-sans-bold.ttf": {
+    "mode": "0o644",
+    "sha256": "2a8e7f713ee79fbccdef3cef5c787aff47580299f7da60144961e7db2ec08211"
+  },
+  "fonts/dm-sans-regular.ttf": {
+    "mode": "0o644",
+    "sha256": "b0ae3e89a7d3ef2b1838bb4b1ceb0b17cc3435af061eee809d76aa623ff116e9"
+  },
+  "fonts/dmsans-OFL.txt": {
+    "mode": "0o644",
+    "sha256": "9af36190332437f5ecd09974de43c1f7c77a310a996cdd8ceb25628b458840e1"
+  },
+  "fonts/manrope-OFL.txt": {
+    "mode": "0o644",
+    "sha256": "58172e0c0fac2cda8a37b348164bb55e44b0e69051e557e92b1d3f6910141f7b"
+  },
+  "fonts/manrope-bold.ttf": {
+    "mode": "0o644",
+    "sha256": "ea1f264039fed13fd36e6d6f49fcae4fe7007def02cf2972b5c7f6d6f1349d06"
+  },
+  "index.html": {
+    "mode": "0o644",
+    "sha256": "585b534e9ecd3360773440a6a8efd9f1099294deac5fde3c6a0b4b0b5b39b32c"
+  },
+  "northstar-demo/index.html": {
+    "mode": "0o644",
+    "sha256": "e2ad9b1045322625567073c4da6329083f6ae78fe8e02a49376150e8fec2e01d"
+  },
+  "styles.css": {
+    "mode": "0o644",
+    "sha256": "eb2804c2d6a3182652d2ddf52e4ed155e3849721bef524cd828820b0117a5adb"
+  }
+}

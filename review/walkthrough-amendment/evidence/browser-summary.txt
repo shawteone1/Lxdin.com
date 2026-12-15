@@ -1,0 +1,3 @@
+PASS 4 device journeys
+PASS 4 device journeys
+PASS both independently linked complete journeys (8 device tests), exact player card and receipt, homepage brand/fonts, retained video decode/audio track/captions/no autoplay.
