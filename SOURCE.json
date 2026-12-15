@@ -7,7 +7,7 @@
   "sha256": {
     "index.html": "1f3c26c148c541c237478e4f9a963e68892368b12750d260ab5f11177e15f294",
     "styles.css": "eb2804c2d6a3182652d2ddf52e4ed155e3849721bef524cd828820b0117a5adb",
-    "demo/index.html": "3944142fe75379a8005f1bb9243dfb48c0ad0749cf0263dc4376b2755b82d3b7",
+    "demo/index.html": "e2ad9b1045322625567073c4da6329083f6ae78fe8e02a49376150e8fec2e01d",
     "brand/lxdin/icon-512.png": "f514d4676b999855ac58793bc27628a14570f9bf6bdcd64390e278e04ad509b6",
     "brand/lxdin/icon-64.png": "1c7c57ff2ceff7dd4325261320c67adf2a6e0a08368b09cd50d36b1e4a93dc30",
     "brand/lxdin/header-432.webp": "b6692a93fcb291ca102e3e143721ce6a8920c0e32d98d6aa81c212b9d1e49c41",
@@ -31,5 +31,11 @@
     "styles.css": "aed1a0cb004e9b3701764c29bbd6bc0fba9d8560fa9e139fab718459f697c700",
     "demo/index.html": "3944142fe75379a8005f1bb9243dfb48c0ad0749cf0263dc4376b2755b82d3b7"
   },
-  "logo_integration_base_commit": "7ba6ac709a03a7a28257ff4fc41c4acebb038131"
+  "logo_integration_base_commit": "7ba6ac709a03a7a28257ff4fc41c4acebb038131",
+  "northstar_demo": {
+    "review_commit": "5dd11d87998f1eb902d1d71f7ffc49934864bc23",
+    "approved_commercial_base": "338ba887badfc09be6280cd6fe155eb407934266",
+    "scope": "Existing fictional demo; club names, embedded mark, receipt identifier and favicon only",
+    "previous_demo_sha256": "3944142fe75379a8005f1bb9243dfb48c0ad0749cf0263dc4376b2755b82d3b7"
+  }
 }

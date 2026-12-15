@@ -1,0 +1,3 @@
+EXISTING BASELINE PRESENTATION ISSUE ipad-landscape {'viewport': 1024, 'width': 1045}
+PASS 4 device journeys
+PASS landing assets, CTA, logo bounds and complete demo journeys. Existing landing overflow reported separately; Chromium viewport checks, native Safari not available.
