@@ -1,0 +1,33 @@
+{
+  "reports": [
+    {
+      "year": "2024",
+      "under20IdentityTheft": 288,
+      "pdfPage": 24,
+      "reportSha256": "ba494b0a1bd991c722cf65619eb518329175b898fb508e8c84fc7dd12e07cac0",
+      "status": 200
+    },
+    {
+      "year": "2025",
+      "under20IdentityTheft": 487,
+      "pdfPage": 32,
+      "reportSha256": "7d1fe453237654d2edcf89b0dd6b8b4b2e633fc1d5d5cfbd7dad5f7c1604a0a2",
+      "status": 200
+    }
+  ],
+  "complaints": [
+    859532,
+    1008597
+  ],
+  "roundedGrowth": 17,
+  "roundedIdentityGrowth": 69,
+  "reported2025LossesBillions": 20.877,
+  "reportedLossGrowth": 26,
+  "modelHoldings": [
+    800000,
+    120000
+  ],
+  "modelReductionPercent": 85,
+  "pressReleaseStatus": 403,
+  "pressReleaseNotUsed": true
+}

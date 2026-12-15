@@ -1,0 +1,102 @@
+[
+  {
+    "device": "desktop",
+    "viewport": [
+      1440,
+      900
+    ],
+    "passed": true,
+    "nativeSafari": false,
+    "barRatio": 0.14999174735915494,
+    "checks": [
+      "security data/labels",
+      "proportional model",
+      "visible assumptions",
+      "readable citations",
+      "keyboard focus",
+      "no overflow/broken images",
+      "video decode/seek/captions/fullscreen/download/no autoplay",
+      "home navigation"
+    ]
+  },
+  {
+    "device": "ipad-landscape",
+    "viewport": [
+      1180,
+      820
+    ],
+    "passed": true,
+    "nativeSafari": false,
+    "barRatio": 0.1499970848880597,
+    "checks": [
+      "security data/labels",
+      "proportional model",
+      "visible assumptions",
+      "readable citations",
+      "keyboard focus",
+      "no overflow/broken images",
+      "video decode/seek/captions/fullscreen/download/no autoplay",
+      "home navigation"
+    ]
+  },
+  {
+    "device": "ipad-portrait",
+    "viewport": [
+      820,
+      1180
+    ],
+    "passed": true,
+    "nativeSafari": false,
+    "barRatio": 0.14999561095505617,
+    "checks": [
+      "security data/labels",
+      "proportional model",
+      "visible assumptions",
+      "readable citations",
+      "keyboard focus",
+      "no overflow/broken images",
+      "video decode/seek/captions/fullscreen/download/no autoplay",
+      "home navigation"
+    ]
+  },
+  {
+    "device": "iphone",
+    "viewport": [
+      390,
+      844
+    ],
+    "passed": true,
+    "nativeSafari": false,
+    "barRatio": 0.14998998397435898,
+    "checks": [
+      "security data/labels",
+      "proportional model",
+      "visible assumptions",
+      "readable citations",
+      "keyboard focus",
+      "no overflow/broken images",
+      "video decode/seek/captions/fullscreen/download/no autoplay",
+      "home navigation"
+    ]
+  },
+  {
+    "device": "ipad-1024",
+    "viewport": [
+      1024,
+      768
+    ],
+    "passed": true,
+    "nativeSafari": false,
+    "barRatio": 0.1499897652838428,
+    "checks": [
+      "security data/labels",
+      "proportional model",
+      "visible assumptions",
+      "readable citations",
+      "keyboard focus",
+      "no overflow/broken images",
+      "video decode/seek/captions/fullscreen/download/no autoplay",
+      "home navigation"
+    ]
+  }
+]

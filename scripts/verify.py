@@ -9,12 +9,12 @@ for name,expected in source['sha256'].items():
  assert hashlib.sha256((public/name).read_bytes()).hexdigest()==expected,name+' differs from approved source'
 assert source['northstar_demo']['previous_demo_sha256']==source['baseline_sha256']['demo/index.html']
 assert source['northstar_demo']['review_commit']=='5dd11d87998f1eb902d1d71f7ffc49934864bc23'
-assert hashlib.sha256((public/'demo/index.html').read_bytes()).hexdigest()==source['walkthrough_amendment']['original_sha256']
+assert hashlib.sha256((public/'demo/index.html').read_bytes()).hexdigest()==source['security_amendment']['classic_variant_sha256']
 assert not re.search('storm', (public/'northstar-demo/index.html').read_text(), re.I)
 assert 'NORTHSTAR-DEMO-001' in (public/'northstar-demo/index.html').read_text()
 assert 'href="northstar-demo/"' in (public/'index.html').read_text()
 landing=(public/'index.html').read_text(); demo=(public/'demo/index.html').read_text()
-assert landing.count('Explore Interactive Demo')==1
+assert landing.count('Explore the original interactive walkthrough')==1
 assert 'href="demo/"' in landing and 'href="../"' in demo
 assert 'LXDiN — A technology venture from LA02UK.' in re.sub(r'<[^>]+>', '', landing)
 for url in ['https://soccercenter.org','https://arenapathway.com','https://la02uk.com']:assert 'href="'+url+'"' in landing

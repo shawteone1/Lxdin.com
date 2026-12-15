@@ -1,0 +1,17 @@
+[
+  {
+    "path": "security.css",
+    "before": null,
+    "after": "be75e6fd8402a839aee875bd2b2f244eceb0bd3a4bf0273ee06ef1f03e5c4d64"
+  },
+  {
+    "path": "index.html",
+    "before": "585b534e9ecd3360773440a6a8efd9f1099294deac5fde3c6a0b4b0b5b39b32c",
+    "after": "c146377e66a4a0ab5d4d7304c9aac5b737369e8310bcd07eeb13a80f0d551f2d"
+  },
+  {
+    "path": "demo/index.html",
+    "before": "3944142fe75379a8005f1bb9243dfb48c0ad0749cf0263dc4376b2755b82d3b7",
+    "after": "3dc57192b63826f8906775bb82c8c6464f197248249093d2e3ed83e9d54ceaf2"
+  }
+]

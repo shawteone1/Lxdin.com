@@ -1,0 +1,94 @@
+[
+  {
+    "device": "desktop",
+    "viewport": [
+      1440,
+      900
+    ],
+    "passed": true,
+    "nativeSafari": false,
+    "checks": [
+      "club mark loads",
+      "no Storm text",
+      "identity card",
+      "health and payment",
+      "paperwork signing simulation",
+      "selective authorization",
+      "club correction and resubmission",
+      "club review",
+      "simulated receipt",
+      "revocation",
+      "reset",
+      "no writes/CSP violations/overflow"
+    ]
+  },
+  {
+    "device": "ipad-landscape",
+    "viewport": [
+      1180,
+      820
+    ],
+    "passed": true,
+    "nativeSafari": false,
+    "checks": [
+      "club mark loads",
+      "no Storm text",
+      "identity card",
+      "health and payment",
+      "paperwork signing simulation",
+      "selective authorization",
+      "club correction and resubmission",
+      "club review",
+      "simulated receipt",
+      "revocation",
+      "reset",
+      "no writes/CSP violations/overflow"
+    ]
+  },
+  {
+    "device": "ipad-portrait",
+    "viewport": [
+      820,
+      1180
+    ],
+    "passed": true,
+    "nativeSafari": false,
+    "checks": [
+      "club mark loads",
+      "no Storm text",
+      "identity card",
+      "health and payment",
+      "paperwork signing simulation",
+      "selective authorization",
+      "club correction and resubmission",
+      "club review",
+      "simulated receipt",
+      "revocation",
+      "reset",
+      "no writes/CSP violations/overflow"
+    ]
+  },
+  {
+    "device": "phone",
+    "viewport": [
+      390,
+      844
+    ],
+    "passed": true,
+    "nativeSafari": false,
+    "checks": [
+      "club mark loads",
+      "no Storm text",
+      "identity card",
+      "health and payment",
+      "paperwork signing simulation",
+      "selective authorization",
+      "club correction and resubmission",
+      "club review",
+      "simulated receipt",
+      "revocation",
+      "reset",
+      "no writes/CSP violations/overflow"
+    ]
+  }
+]

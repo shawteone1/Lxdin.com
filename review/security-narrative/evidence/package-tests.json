@@ -1,0 +1,13 @@
+{
+  "files": 21,
+  "zipBytes": 952185,
+  "zipSha256": "7257a57890439a1c58932ca4788ed000cfa8bd488347c5249f15b29a55978e97",
+  "archiveFileMode": "0644",
+  "archiveDirectoryMode": "0755",
+  "existingDirectoryPreservedByNativeUnzip": "0o700",
+  "explicitFiveFolderPermissionStepTested": true,
+  "combinedOverlayMatchesCandidate": true,
+  "exactBackupRestoreExercised": true,
+  "brandSafeRollbackExercised": true,
+  "retainedOverviewUnchanged": true
+}
