@@ -1,0 +1,1 @@
+PASS: homepage video link, no autoplay, playback, captions and complete public walkthrough at four viewport sizes.
